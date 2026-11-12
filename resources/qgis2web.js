@@ -4,15 +4,15 @@ var map = new ol.Map({
     renderer: 'canvas',
     layers: layersList,
     view: new ol.View({
-        constrainResolution: true,
-        maxZoom: 28,
-        minZoom: 1,
-        
+        constrainResolution: false,
+        maxZoom: 20,
+        minZoom: 10,
+        extent: [517641.777871, 6851722.399623, 569824.947376, 6880325.447267],
     })
 });
 
 //initial view - epsg:3857 coordinates if not "Match project CRS"
-map.getView().fit([518213.594108, 6848195.210718, 583044.248648, 6884496.192128], map.getSize());
+map.getView().fit([517641.777871, 6851722.399623, 569824.947376, 6880325.447267], map.getSize());
 
 //change cursor
 function pointerOnFeature(evt) {
